@@ -1,197 +1,204 @@
-<p align="center">
-  <img src="./profile-banner.png" alt="Imane Berrada — AI Engineering Student" width="100%">
-</p>
-<h3 align="center">
-  AI Engineering Student · RAG · LLMs · Multi-Agent Systems · Applied ML
-</h3>
+# Imane Berrada
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/imane-berrada-ai">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:berrada.imane.ia@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
+\<p align="center">
+&#x20; \<img src="./profile-banner.png" alt="Imane Berrada — AI Engineer" width="100%">
+\</p>
 
----
+\<h3 align="center">
+&#x20; AI Engineering Student · Applied AI · RAG · LLMs · Multi-Agent Systems
+\</h3>
 
-## About
-
-AI Engineering student at **ENIAD Berkane — Université Mohammed Premier**, focused on building practical AI systems beyond the notebook.
-
-I enjoy turning real-world, unstructured data into intelligent applications through **RAG pipelines, LLMs, multi-agent systems, NLP, document processing, and applied machine learning**.
-
-My projects cover legal intelligence, medical document processing, clinical workflows, financial due diligence, and interactive AI/ML education.
-
-🎯 **Currently seeking a final-year PFE internship in AI/ML, RAG, LLMs, or intelligent systems in Morocco or abroad.**
+\<p align="center">
+&#x20; \<a href="[https://www.linkedin.com/in/imane-berrada-ai](https://www.linkedin.com/in/imane-berrada-ai)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square\&logo=linkedin\&logoColor=white)" alt="LinkedIn">
+&#x20; \</a>
+&#x20; \<a href="mailto\:berrada.imane.ia\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=flat-square\&logo=gmail\&logoColor=white)" alt="Email">
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/Berradaimane](https://github.com/Berradaimane)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)" alt="GitHub">
+&#x20; \</a>
+\</p>
 
 ---
 
-### 🛠️ Tech Stack
+## About Me
+
+I'm a final-year **AI Engineering student** at the École Nationale de l’Intelligence Artificielle et du Digital (ENIAD), Université Mohammed Premier (UMP), Morocco.
+
+My interests lie at the intersection of **Generative AI, intelligent information retrieval, document understanding, and applied machine learning**.
+
+I enjoy building end-to-end AI applications that go beyond experimentation: from data extraction and retrieval pipelines to intelligent agents, backend services, and usable interfaces.
+
+I have worked on projects involving legal intelligence, insurance claim automation, medical document processing, and multi-agent financial analysis.
+
+**Currently seeking a 6-month final-year PFE internship starting February 2027**, focused on AI Engineering, GenAI, RAG, or intelligent systems.
+
+---
+
+## Technical Skills
 
 **AI & Machine Learning**
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/-scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![RAG](https://img.shields.io/badge/-RAG-6E56CF?style=flat-square)
-![LLMs](https://img.shields.io/badge/-LLMs-6E56CF?style=flat-square)
-![LangGraph](https://img.shields.io/badge/-LangGraph-1C3C3C?style=flat-square)
-![Computer Vision](https://img.shields.io/badge/-Computer%20Vision-6E56CF?style=flat-square)
-![DQN](https://img.shields.io/badge/-DQN-6E56CF?style=flat-square)
-![PPO](https://img.shields.io/badge/-PPO-6E56CF?style=flat-square)
-![GRPO](https://img.shields.io/badge/-GRPO-6E56CF?style=flat-square)
 
-**Retrieval & Document AI**
-![FAISS](https://img.shields.io/badge/-FAISS-0467DF?style=flat-square)
-![BM25](https://img.shields.io/badge/-BM25-0467DF?style=flat-square)
-![PyMuPDF](https://img.shields.io/badge/-PyMuPDF-0467DF?style=flat-square)
-![Tesseract OCR](https://img.shields.io/badge/-Tesseract%20OCR-0467DF?style=flat-square)
 
-**Multi-Agent Systems**
-![LangGraph](https://img.shields.io/badge/-LangGraph-1C3C3C?style=flat-square)
-![JADE](https://img.shields.io/badge/-JADE-1C3C3C?style=flat-square)
-![MCP](https://img.shields.io/badge/-MCP-1C3C3C?style=flat-square)
-![A2A](https://img.shields.io/badge/-A2A-1C3C3C?style=flat-square)
 
-**Backend & Infrastructure**
-![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/-Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+\
 
-**Frontend**
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Streamlit](https://img.shields.io/badge/-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+
+**Generative AI & Retrieval**
+
+
+
+
+
+
+\
+
+
+**Document AI & NLP**
+
+
+\
+
+
+**Backend & Deployment**
+
+
+
+
+\
+
+
+**Frontend & Prototyping**
+
+
+\
+
 
 ---
 
 ## Featured Projects
 
-### 🏛️ [Mizan — AI Legal Assistant for Moroccan SMEs](https://github.com/AouannarDoua/LegalAI_Morocco_PFA)
+### 1. VeriClaim — Explainable AI for Insurance Claims
 
-Bilingual AI legal assistant designed to help Moroccan SMEs interact with legal and judicial information.
+**AXA HackShield Graduate Hackathon 2026 · OUTLYNX Team**
 
-- Automated scraping and processing pipeline for **4,176 Moroccan judicial decisions + 50 laws**
-- OCR + PyMuPDF document extraction
-- Hybrid retrieval combining **BM25 + FAISS**
-- Multilingual embeddings using `multilingual-e5-small`
-- Llama 3.3 70B for answer generation
-- Source-grounded responses designed to reduce hallucinations
-- Full-stack architecture with React, Flask, and Docker
+A multimodal AI prototype that processes automobile insurance claims and produces traceable decisions, explainable fraud signals, and draft claim letters.
 
-`RAG` `BM25` `FAISS` `Llama 3.3` `Flask` `React` `PyMuPDF` `OCR` `Docker`
+My contributions:
 
-📊 **4,226-document corpus · 92% hallucination-evaluation score · 100% source fidelity**
+- Document AI: structured document extraction and OCR.
+- EvidenceStore construction, validation, and evidence provenance.
+- Contractual RAG with BM25 retrieval and clause relationships.
+- Citation validation, including semantic verification with NLI.
+- Decision-support validation and deterministic decision engine.
+- Deterministic generation of draft claim correspondence.
 
----
+**Project results:** 4/4 official scenarios and 12/12 perturbed scenarios passed, with 127 automated tests.
 
-### 🏥 MedSanad — AI Microservices Platform for Medical Practices
+`Python` `Document AI` `OCR` `RAG` `BM25` `NLI` `EvidenceStore` `Streamlit`
 
-**Private team project**
-
-AI-powered microservices platform designed to assist medical practices with medical document processing, patient information, and intelligent assistance.
-
-My contributions include:
-
-- 📄 **Medical report (bilans) extraction module**
-- 🔎 **Patient-dossier RAG module**
-- 🤖 **AI assistant interface**
-- 🔐 **Authentication and login interface**
-- Medical document processing using PyMuPDF and Tesseract OCR
-- Retrieval using FAISS/BM25
-- LLM integration through Groq
-- Frontend integration with backend microservices
-- Dockerized service architecture
-
-`FastAPI` `PyMuPDF` `Tesseract` `FAISS` `BM25` `Groq` `React` `Docker`
-
-> 🔒 Repository is private because it is a collaborative project.
+[Explore the team repository](https://github.com/AouannarDoua/HackShield-Graduate-Hackathon-2026-Data-AI-Challenge/tree/BRANCH_OUTLYNX)
 
 ---
 
-### ⚕️ [SysOrient-Clinique — Multi-Agent Clinical Orientation](https://github.com/AouannarDoua/SysOrient-Clinique)
+### 2. Mizan — AI Legal Assistant for Moroccan SMEs
 
-Multi-agent clinical orientation workflow developed as a **Multi-Agent Systems course project**.
+A bilingual legal intelligence platform designed to help Moroccan SMEs retrieve and understand Moroccan legal and judicial information.
 
-The system guides patients through a structured clinical journey using specialized AI agents, with human-in-the-loop interactions.
+- Automated collection and processing of 4,176 Moroccan judicial decisions and 50 laws.
+- PDF extraction using PyMuPDF and OCR.
+- Hybrid retrieval combining BM25 and FAISS.
+- Multilingual embeddings with `multilingual-e5-small`.
+- LLM-based answer generation using Llama 3.3 70B.
+- Source-grounded responses with citation-oriented retrieval.
+
+**Reported evaluation:** 92% hallucination-evaluation score and 100% source fidelity.
+
+`Python` `RAG` `BM25` `FAISS` `Llama 3.3` `Flask` `React` `Docker`
+
+[Explore Mizan](https://github.com/AouannarDoua/LegalAI_Morocco_PFA)
+
+---
+
+### 3. MedSanad — AI Microservices for Medical Practices
+
+**Private collaborative project**
+
+An AI-powered platform designed to assist medical practices with document processing, patient information retrieval, and intelligent assistance.
+
+My contributions:
+
+- Medical report extraction module.
+- Patient-dossier RAG module.
+- AI assistant interface.
+- Authentication and login interface.
+- Integration of document processing and retrieval services.
+
+`FastAPI` `PyMuPDF` `Tesseract OCR` `FAISS` `BM25` `Groq` `React` `Docker`
+
+> Repository is private because this is a collaborative project.
+
+---
+
+### 4. Sovereign Mind — Multi-Agent Financial Intelligence
+
+**CDG Capital MIATHON 2025 · Team project**
+
+A multi-agent financial intelligence platform designed to address financial analysis and business intelligence challenges.
+
+The system combines specialized agents, information retrieval, financial analysis, interactive visualization, and automated reporting.
+
+`LangGraph` `LLMs` `Groq` `Tavily` `FastAPI` `React` `D3.js`
+
+---
+
+### 5. SysOrient-Clinique — Multi-Agent Clinical Orientation
+
+A multi-agent clinical orientation workflow developed as a university project.
+
+The application guides patients through a structured clinical journey using specialized agents and human-in-the-loop interactions.
 
 `LangGraph` `FastAPI` `Streamlit` `Ollama` `MCP` `Docker`
 
----
-
-### 🕹️ [DRL Interactive Explorer](https://github.com/Berradaimane/drl-explorer)
-
-Interactive educational website designed to make **Deep Reinforcement Learning** concepts easier to understand.
-
-Covers agents, environments, rewards, policies, and reinforcement learning algorithms through interactive explanations and visualizations.
-
-`Python` `JavaScript` `HTML`
-
----
-
-### 🤝 InsightDeal — Multi-Agent Due Diligence
-
-Multi-agent platform designed to assist with **financial and business due diligence for Moroccan SMEs**.
-
-Adapted from a hackathon project for an internship challenge, using specialized AI agents to analyze and synthesize business information.
-
-`LangGraph` `Multi-Agent Systems` `LLMs`
-
----
-
-## 🏆 Hackathons
-
-### 🧠 Sovereign Mind — CDG Capital MIATHON 2025
-
-Multi-agent financial intelligence platform developed by a team of 5 to address two financial intelligence challenges.
-
-The platform combines AI agents, real-time information retrieval, financial analysis, interactive visualization, and automated reporting.
-
-`LangGraph` `Groq Llama 3.3 70B` `Tavily` `FastAPI` `SSE` `React` `D3.js` `ReportLab`
+[Explore the project](https://github.com/AouannarDoua/SysOrient-Clinique)
 
 ---
 
 ## Other Projects
 
-| Project | Description | Stack |
-|---|---|---|
-| ❤️ [**Heart Disease Classifier**](https://github.com/Berradaimane/heart-disease-prediction-web-app) | SVM model achieving 85.2% accuracy and F1-score of 0.846, served through a Flask API | `scikit-learn` `Flask` |
-| 📝 [**Smart Notes AI**](https://github.com/Berradaimane/smart-notes-ai) | RAG-powered study assistant for interacting with personal study documents | `Streamlit` `FAISS` `Groq` `PyMuPDF` |
+| Project                                                                                      | Description                                                                               | Technologies                    |
+| -------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- | ------------------------------- |
+| [DRL Interactive Explorer](https://github.com/Berradaimane/drl-explorer)                     | Interactive educational platform for Deep Reinforcement Learning concepts and algorithms. | Python, JavaScript, HTML        |
+| [Smart Notes AI](https://github.com/Berradaimane/smart-notes-ai)                             | RAG-powered assistant for querying personal study documents.                              | Streamlit, FAISS, Groq, PyMuPDF |
+| [Heart Disease Prediction](https://github.com/Berradaimane/heart-disease-prediction-web-app) | Heart disease classification using an SVM model, served through a Flask API.              | Scikit-learn, Flask             |
 
 ---
 
-## 🎓 Education
+## Education
 
-| Degree | Institution |
-|---|---|
-| **Engineering Cycle — AI** | ENIAD Berkane · Université Mohammed Premier |
-| **DUT — Web & Mobile Development** | EST Nador |
-
----
-
-## 🔭 Currently Exploring
-
-- 🔎 Advanced RAG & retrieval pipelines
-- 🤖 Multi-Agent architectures
-- 📄 Document AI & multilingual OCR
-- 🧠 LLM-based intelligent systems
-- ⚙️ Production-ready AI microservices
+| Degree                                           | Institution                                                                                             |
+| ------------------------------------------------ | ------------------------------------------------------------------------------------------------------- |
+| **Engineering Degree — Artificial Intelligence** | École Nationale de l’Intelligence Artificielle et du Digital (ENIAD), Université Mohammed Premier (UMP) |
+| DUT — Web & Mobile Development                   | École Supérieure de Technologie (EST), Nador                                                            |
 
 ---
 
-## 🤝 Let's Connect
+## Currently Exploring
 
-<p align="center">
-  <b>Open to PFE opportunities in AI/ML, RAG, LLMs & Multi-Agent Systems.</b>
-</p>
+- Advanced RAG and retrieval optimization.
+- LLM reasoning and evaluation.
+- Multi-agent orchestration and communication.
+- Document intelligence and multimodal AI.
+- Reinforcement Learning: DQN, PPO, and GRPO.
+- Production-oriented AI systems and deployment.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/imaneberrada-ai">LinkedIn</a>
-  ·
-  <a href="mailto:berrada.imane.ia@gmail.com">berrada.imane.ia@gmail.com</a>
-</p>
+---
 
-<p align="center">
-  <i>Building intelligent systems that retrieve, reason and create impact.</i>
-</p>
+## Let's Connect
+
+\<p align="center">   \<b>Interested in building practical AI systems and solving real-world problems?\</b> \</p>
+
+\<p align="center">   \<a href="[https://www.linkedin.com/in/imane-berrada-ai](https://www.linkedin.com/in/imane-berrada-ai)">LinkedIn\</a>   \&nbsp;·\&nbsp;   \<a href="mailto\:berrada.imane.ia\@gmail.com">Email\</a>   \&nbsp;·\&nbsp;   \<a href="[https://github.com/Berradaimane](https://github.com/Berradaimane)">GitHub\</a> \</p>
+
+\<p align="center">   \<i>Building AI systems that retrieve, reason, and deliver.\</i> \</p>
